@@ -1,0 +1,17 @@
+<div class="task-list">
+ <
+  
+  <div class="tarjeta">
+    <h3>Lista de cursos</h3>
+
+    <div class="curso" *ngFor="let curso of cursos">
+      <p>Nombre del curso: {{curso.nombre}}</p>
+      <p>Docente asignado: {{curso.docente}}</p>
+      
+      <p [ngClass]="curso.estado ? 'Activo' : 'Inactivo'">
+        Estado: {{curso.estado ? 'Activo' : 'Inactivo'}}
+      </p>
+      <button class="boton-secundario" (click)="cambiarEstado(curso)">Cambiar Estado</button>
+    </div>
+  </div>
+</div>
